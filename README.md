@@ -27,6 +27,7 @@
 
 | リポジトリ名 | 説明 |
 |--------------|------|
+| [cub-navigation-2](https://github.com/tamai-hideyuki/cub-navigation-2) | 125cc 以下のバイク向けのナビ。通れない道（高速・自専道・二輪通行止めなど）を OSM の段階で地図のデータから消し、二輪車協会の一覧や県警の交通規制のデータとも突き合わせて規制を補う。iPhone 側は Expo + Valhalla（Swift のネイティブモジュール）+ MapLibre で、ルートの計算も地図の表示も端末の中だけで行い、圏外でもリルートできる。ナビの本体は画面・声・GPS に依存しない TypeScript で書いてテスト |
 | [heyawari](https://github.com/tamai-hideyuki/heyawari) | 会議室の予約管理システム。二重予約をアプリ側のチェックではなく、PostgreSQL の排他制約（`EXCLUDE USING gist` + `tstzrange`）で防ぐことを設計の中心に置き、同時リクエストの競合を DB で確実に止める。Hono + Drizzle + React（TanStack Router / Query）の pnpm モノレポ構成 |
 | [stardust-notes](https://github.com/tamai-hideyuki/stardust-notes) | 書いた言葉が星になるメモ帳。保存すると文字が粒子に分解されて星になり、共通キーワードを持つメモ同士が星座として結ばれる（WebGL）。シードと時計を固定して描画を再現可能にし、ユニット / ブラウザ / Playwright E2E のテストで見た目の挙動まで検証 |
 | [brain-cabinet](https://github.com/tamai-hideyuki/brain-cabinet) | ノートの意味を理解し、思考の成長を可視化する「外部脳」。ローカル埋め込み（MiniLM + HNSW）によるセマンティック検索、SM-2 による間隔反復、思考の変化を追う Drift 分析などを実装。React + Three.js / Hono / SQLite + Drizzle のモジュラーモノリス構成で、CI とテストを備えて継続開発中 |
